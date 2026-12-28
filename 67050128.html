@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thitima Naeopaya</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="image0128/image0128_39.png" type="image/่jpg">
+    <link rel="stylesheet" href="67050128.css">
+</head>
+
+
+<body>
+
+<!-- Navbar page -->
+<header>
+    <a href="#" class="logo">
+        <img id="navLogo" src="image0128/image0128_38.png" alt="Thitima Logo">
+    </a>
+    <nav>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+        </button>
+
+        <ul id="navMenu">
+            <li><a href="images/experience.png" target="_blank">Experience</a></li>
+            <li><a href="#properties">Project</a></li>
+            <!-- <li><a href="https://patch-freckle-916.notion.site/PhysIoT-Physics-and-IoT-System-Engineering-Dual-Degree-Program-60b5a46ac6774137b2cd66bf07e27eff?source=copy_link" target="_blank" rel="noopener noreferrer">Calendar</a></li> -->
+            <li><a href="#footer">Contact</a></li>
+            <li>
+                <a href="#" class="badge-status">
+                    <span class="status-dot"></span>
+                    Open to Internship
+                </a>
+            </li>
+            <li>
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle Daylight and Midnight theme" aria-pressed="false">
+                    <span class="theme-toggle-text" id="themeToggleText">Daylight</span>
+                    <span class="theme-toggle-thumb" aria-hidden="true">
+                        <!-- Daylight -->
+                        <svg class="theme-icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                            <circle cx="12" cy="12" r="4"/>
+                            <line x1="12" y1="2.5" x2="12" y2="5"/>
+                            <line x1="12" y1="19" x2="12" y2="21.5"/>
+                            <line x1="2.5" y1="12" x2="5" y2="12"/>
+                            <line x1="19" y1="12" x2="21.5" y2="12"/>
+                            <line x1="5.3" y1="5.3" x2="7.1" y2="7.1"/>
+                            <line x1="16.9" y1="16.9" x2="18.7" y2="18.7"/>
+                            <line x1="18.7" y1="5.3" x2="16.9" y2="7.1"/>
+                            <line x1="7.1" y1="16.9" x2="5.3" y2="18.7"/>
+                        </svg>
+                        <!-- Midnight -->
+                        <svg class="theme-icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18.39 14.3A7.5 7.5 0 1 1 12.3 5.61a5.8 5.8 0 0 0 6.09 8.69Z"/>
+                            <path d="M16.5 3.9L17.1 5.6L18.8 6.2L17.1 6.8L16.5 8.5L15.9 6.8L14.2 6.2L15.9 5.6Z"/>
+                            <path d="M19.8 9L20.15 10.05L21.2 10.4L20.15 10.75L19.8 11.8L19.45 10.75L18.4 10.4L19.45 10.05Z"/>
+                        </svg>
+                    </span>
+                </button>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Home page -->
+<section class="home" id="home">
+    <div class="home-bg" aria-hidden="true"></div>
+    <div class="home-bg-overlay" aria-hidden="true"></div>
+
+    <canvas id="snowCanvas" aria-hidden="true"></canvas>
+
+    <div class="home-decor" aria-hidden="true">
+    <img id="homeDecorImg" src="image0128/image0128_50.png" alt="">
+    </div>
+
+    <div class="home-content">
+        <h1 class="home-headline">
+            <span class="headline-main">ENJOY DESIGNS MADE TO SHINE</span>
+            <span class="main-accent">THROUGH MY WORK</span>
+        </h1>
+
+        <div class="home-divider" aria-hidden="true">
+            <svg class="flake-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="12" y1="3" x2="12" y2="21"/>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="5.6" y1="5.6" x2="18.4" y2="18.4"/>
+                <line x1="18.4" y1="5.6" x2="5.6" y2="18.4"/>
+            </svg>
+            <svg class="flake-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="2" x2="12" y2="22"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/>
+                <line x1="19.07" y1="4.93" x2="4.93" y2="19.07"/>
+                <polyline points="9.5 4.5 12 7 14.5 4.5"/>
+                <polyline points="9.5 19.5 12 17 14.5 19.5"/>
+                <polyline points="4.5 9.5 7 12 4.5 14.5"/>
+                <polyline points="19.5 9.5 17 12 19.5 14.5"/>
+            </svg>
+            <svg class="flake-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="12" y1="3" x2="12" y2="21"/>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="5.6" y1="5.6" x2="18.4" y2="18.4"/>
+                <line x1="18.4" y1="5.6" x2="5.6" y2="18.4"/>
+            </svg>
+        </div>
+
+        <p class="home-desc">
+            A collection of my design work, professional experience, and complete projects. Get to know me better here, I hope my work becomes a good story for your day.
+        </p>
+    </div>
+</section>
+
+<!-- Product Design Card -->
+<section class="design-section" id="product-design">
+    <div class="container">
+        
+        <div class="section-header">
+            <h2 class="section-title">Product Design</h2>
+        </div>
+
+        <div class="slider-wrapper">
+            <div class="properties-grid design-grid" id="productTrack">
+                
+                <!-- Card 1 -->
+                <div class="design-card">
+                    <div class="design-img-box">
+                        <img src="image0128/image0128_23.png" alt="Product Design Preview">
+                    </div>
+                    <div class="design-card-body">
+                        <span class="card-award">Gold Medal</span>
+                        <a href="https://physiot.kmitl.ac.th/th" target="_blank" class="card-project-title">
+                            K-Mag Tracer <span class="arrow-icon">&#8599;</span>
+                        </a>
+                        <p class="card-purpose">
+                            <strong><!--Purpose:--></strong> Curious what a magnetic field really looks like? Connect this web app to your sensor via WiFi and Bluetooth to measure in Gauss (G) and Tesla (T), watch live graphs unfold, and master lab theories with ease.
+                        </p>
+                        <div class="card-credits">
+                            <p><strong>Team member:</strong> Phranai S., Thitima N., Jidapa J.</p>
+                            <p><strong>Advisor:</strong> Assoc.Prof.Dr.Pattareeya D., Asst.Prof.Dr.Thanawit A.</p>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <!-- <a href="https://example.com/workflow" target="_blank" class="btn-pill btn-white">Details</a> -->                  
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                            data-win-title="K-mag Tracer"
+                            data-category="Gold Medal, Thailand Research Expo 2026"
+                            data-heading="K-Mag Tracer"
+                            data-desc="This web application is designed to be used with a magnetic field sensor device in laboratories and for educational theories. It works as a website that connects to the device via Wi-Fi and Bluetooth. Users can measure magnetic fields in Gauss (G) and Tesla (T) to generate different types of graphs. In addition, the platform features various lessons, and users can track their learning progress for each topic, which can be applied to various engineering fields."
+                            data-role="UX/UI Designer"
+                            data-year="2025-2026"
+                            data-status="Gold Medal"
+                            data-note="Full UX research, wireframing, and interactive UI system"
+                            data-media="image0128/image0128_40.mp4"
+                            data-links="github | GitHub Repo | https://github.com/thitima223 ; scholarships | Scholarships | https://kris.kmitl.ac.th/en/6897/ ; vote | KMITL Vote | https://expo.kmitl.ac.th/en/innovations/k-mag-tracer-%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%81%E0%B8%9E%E0%B8%A5%E0%B8%95%E0%B8%9F%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%9C%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B9%84%E0%B8%AD%E0%B9%82%E0%B8%AD%E0%B8%97%E0%B8%B5 ; figma | UI | https://www.figma.com/design/kitbPFo9g44KMJMap1OXTb/K-Mag-Tracer-WebApp?t=WOTJFyZ4PzWFRH2z-1">Details</button>
+                            <div class="btn-group-right">
+                                <a href="https://miro.com/app/board/uXjVE_NRdL8=/?share_link_id=845339414690" target="_blank" class="btn-pill btn-tag">
+                                <span class="feature-item"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/miro.png" alt="miro" class="feature-img"></span> UX</a>
+                                <a href="https://www.figma.com/design/kitbPFo9g44KMJMap1OXTb/K-Mag-Tracer-WebApp?t=WOTJFyZ4PzWFRH2z-1" target="_blank" class="btn-pill btn-tag">
+                                <span class="feature-item"><img src="https://s3-figma-hubfile-images-production-cdn-cgi.figma.com/cdn-cgi/image/format=auto,quality=85/hub/file/carousel/img/67a137a96705060cfb1681d0c25664d790fb9d4a" alt="figma" class="feature-img"></span> UI</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                 <div class="design-card">
+                    <div class="design-img-box">
+                        <img src="image0128/image0128_25.png" alt="Product Design Preview">
+                    </div>
+                    <div class="design-card-body">
+                        <!-- <span class="card-award">Gold Medal</span> -->
+                        <a href="https://group-project-indol-gamma.vercel.app/" target="_blank" class="card-project-title">
+                            IoT Engineering Website <span class="arrow-icon">&#8599;</span>
+                        </a>
+                        <p class="card-purpose">
+                            <strong></strong> Where curiosity meets the right mentor. The Department of IoT Systems Engineering at KMITL showcases programs, projects, admissions, awards, and events, matching your skills with faculty expertise for competitions and research.
+                        </p>
+                        <div class="card-credits">
+                            <p><strong>Team member:</strong> Thitima N., Jidapa J., Sirawuth B., Surapitch B., Aniwat S.</p>
+                            <p><strong>Advisor:</strong> Asst.Prof.Dr.Pikulkaew T.</p>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="IoT Engineering Website"
+                                data-category="Group Project, Mobile Application Development"
+                                data-heading="IoT Engineering Website"
+                                data-desc="This website is designed for the Department of IoT System Engineering at KMITL to introduce its academic programs, including dual-degree options, as well as the admissions system and entry requirements. It also presents sample coursework, student projects, and competition awards. Most notably, the platform features a matching system that pairs users' skills with faculty members' expertise, helping them develop further through competitions, projects, and research. In addition, an events function lets users view the dates and times of faculty activities."
+                                data-role="UX/UI Designer"
+                                data-year="2025-2026"
+                                data-status="Group Project"
+                                data-note="Full UX research, wireframing, and interactive UI system"
+                                data-media="image0128/image0128_49.mp4"
+                                data-links="github | GitHub Repo | https://github.com/thitima223/group_project_IoT ; miro | UX | https://miro.com/app/board/uXjVGOOo-fs=/?share_link_id=438709962996 ; figma | UI | https://www.figma.com/design/KwVwHpcieRUraiejSaHs8Y/IoT-Web?node-id=0-1&t=xtpUzIInGInS2zBR-1">Details</button>
+                                <div class="btn-group-right">
+                                 <a href="https://miro.com/app/board/uXjVGOOo-fs=/?share_link_id=438709962996" target="_blank" class="btn-pill btn-tag">
+                                <span class="feature-item"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/miro.png" alt="miro" class="feature-img"></span> UX</a>
+                                <a href="https://www.figma.com/design/KwVwHpcieRUraiejSaHs8Y/IoT-Web?node-id=0-1&t=xtpUzIInGInS2zBR-1" target="_blank" class="btn-pill btn-tag">
+                                <span class="feature-item"><img src="https://s3-figma-hubfile-images-production-cdn-cgi.figma.com/cdn-cgi/image/format=auto,quality=85/hub/file/carousel/img/67a137a96705060cfb1681d0c25664d790fb9d4a" alt="figma" class="feature-img"></span> UI</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+
+                <!-- Card 3 -->
+                 <div class="design-card">
+                    <div class="design-img-box">
+                        <img src="image0128/image0128_24.png" alt="Product Design Preview">
+                    </div>
+                    <div class="design-card-body">
+                        <!-- <span class="card-award">Gold Medal</span> -->
+                        <a href="https://road-sage.vercel.app/" target="_blank" class="card-project-title">
+                            Road <span class="arrow-icon">&#8599;</span>
+                        </a>
+                        <p class="card-purpose">
+                            <strong></strong> Spotted a cracked road or pothole? Fix it faster with "ROAD" Powered by Roboflow and YOLOv11, it classifies damage, lets users pin locations on Google Maps, auto-generates official letters, and tracks repair status until completion.
+                        </p>
+                        <div class="card-credits">
+                            <p><strong>Team member:</strong> Jidapa J., Thitima N., Sirawuth B., Surapitch B., Aniwat S.</p>
+                            <p><strong>Advisor:</strong> Asst.Prof.Dr.Pikulkaew T.</p>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                            data-win-title="Road"
+                            data-category="Group Project, Artificial Intelligence Of Things"
+                            data-heading="Road"
+                            data-desc="This website is designed for submitting road repair requests directly to local authorities. It uses image classification built with Roboflow and trained on YOLOv11 to identify different types of road damage, such as cracks and potholes. Users can pin damaged locations on Google Maps and automatically generate official letters ready for submission. In addition, submitters can track their request status throughout the process until authorities update it once the repairs are completed."
+                            data-role="UX/UI Designer"
+                            data-year="2025-2026"
+                            data-status="Group Project"
+                            data-note="Full UX research, wireframing, and interactive UI system"
+                            data-media="image0128/image0128_43.mp4"
+                            data-links="github | GitHub Repo | https://github.com/thitima223/group_project_ROAD ; roboflow | Data | https://www.dropbox.com/scl/fo/y6xjwvkv9u0b6z4zt8hga/AFkvjAyQiElQ0_8UckNWWko?rlkey=inv6kbwuy2lohrrd61uykcpt3&st=206pj4vm&dl=0; figma | UI | https://www.figma.com/design/Nc9h5ZJFJbnnrh651pGK2H/Road-dd?node-id=2001-2&t=MZg2qFOzuvlQsaCq-1">Details</button>                            <div class="btn-group-right">
+                                <!-- <a href="https://example.com/ux" target="_blank" class="btn-pill btn-tag"> -->
+                                <!-- <span class="feature-item"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/miro.png" alt="miro" class="feature-img"></span> UX</a> -->
+                                <a href="https://www.figma.com/design/Nc9h5ZJFJbnnrh651pGK2H/Road-dd?node-id=2001-2&t=MZg2qFOzuvlQsaCq-1" target="_blank" class="btn-pill btn-tag">
+                                 <span class="feature-item"><img src="https://s3-figma-hubfile-images-production-cdn-cgi.figma.com/cdn-cgi/image/format=auto,quality=85/hub/file/carousel/img/67a137a96705060cfb1681d0c25664d790fb9d4a" alt="figma" class="feature-img"></span> UI</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <!-- ชุดควบคุมสไลด์: ซ้าย-ขวา + จุด -->
+            <div class="slider-controls">
+                <button class="nav-btn" id="prodPrevBtn" aria-label="Previous">&#8249;</button>
+                <div class="dots-container" id="prodDots"></div>
+                <button class="nav-btn" id="prodNextBtn" aria-label="Next">&#8250;</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Monitor and Hardware control Design Card -->
+<section class="design-section" id="hardware-control-design">
+<div class="container">
+        
+        <div class="section-header">
+            <h2 class="section-title">Monitor and Hardware control Design</h2>
+        </div>
+
+        <div class="slider-wrapper">
+            <div class="properties-grid design-grid" id="monitorTrack">
+                
+                <!-- Monitor Card 1 -->
+                <div class="design-card">
+                    <div class="design-img-box">
+                        <img src="image0128/image0128_26.png" alt="Monitor Design Preview">
+                    </div>
+                    <div class="design-card-body">
+                        <a href="https://velocityconsole-demo.vercel.app/" target="_blank" class="card-project-title">
+                            Fluid velocity control <span class="arrow-icon">&#8599;</span>
+                        </a>
+                        <p class="card-purpose">
+                            <strong></strong> Velocity Console is a C# Windows Forms app that calculates and visualizes fluid velocity in a syringe pump. It sends Start, Stop, and Refill commands to a microcontroller via serial port, tracks volume, and logs CSV data.
+                         </p>
+                        <div class="card-credits">
+                            <p><strong>Team member:</strong> Thitima N., Pakkhanan S., </p>
+                            <p><strong>Advisor:</strong> Asst.Prof.Dr.Prathan B., Asst.Prof.Dr.Soontorn T.</p>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                            data-win-title="Fluid velocity control"
+                            data-category="Oral Presentation, SPIE Photonics West 2027"
+                            data-heading="Fluid velocity control"
+                            data-desc="Velocity Console is a C# desktop application developed using Windows Forms on the .NET Framework 4.0. It is designed to calculate and visualize fluid velocity in a syringe pump system. Users can select preset speeds or enter a custom speed and control the syringe using Start, Stop, and Refill commands. The application communicates with an ESP32 microcontroller through a serial COM port. The ESP32 works with a CNC Shield and stepper motor driver to control the rotation of the stepper motor, which drives the syringe mechanism. The application also calculates syringe movement and fluid volume, displays velocity over time, and records data in CSV format for further analysis."
+                            data-tags="Wi-Fi, Bluetooth, Data Visualization, UI/UX, Figma"
+                            data-role="UX/UI Designer"
+                            data-year="2026-Present"
+                            data-status="Group Project"
+                            data-media="image0128/image0128_44.mp4"
+                            data-links="github | GitHub Repo | https://github.com/thitima223/Velocity_Console-sample ">Details</button>
+                            <div class="btn-group-right">
+                                <a href="https://velocityconsole-demo.vercel.app/" target="_blank" class="btn-pill btn-tag">
+                                <span class="feature-item"><img src="https://img.icons8.com/?size=100&id=WmormZxgdCsn&format=png&color=ffffff" alt="demo" class="feature-img"></span> Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Monitor Card 2 -->
+                <div class="design-card">
+                    <div class="design-img-box">
+                        <img src="image0128/image0128_27.png" alt="Monitor Design Preview">
+                    </div>
+                    <div class="design-card-body">
+                        <a href="https://thermalstagecontrol-demo.vercel.app/" target="_blank" class="card-project-title">
+                            Thermal Stage Control - Japan <span class="arrow-icon">&#8599;</span>
+                        </a>
+                        <p class="card-purpose">
+                            <strong></strong> Precision thermal control, scaled up. Built with C#, this app monitors and controls TEC modules via serial COM port, upgraded to 9 channels and 10 sensors with expanded graphs, calibration, and CSV export.
+                        </p>
+                        <div class="card-credits">
+                            <p><strong>Team member:</strong> Thitima N.</p>
+                            <p><strong>Advisor:</strong> Assoc.Prof.Dr.Takami Abe, Asst.Prof.Dr.Prathan B.</p>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="Thermal Stage Control - Japan"
+                                data-category="Short-Term Visiting Trainee, Japan"
+                                data-heading="Thermal Stage Control"
+                                data-desc="This C# Windows Forms application on the .NET Framework monitors and controls the temperature of thermoelectric cooler (TEC) modules. It communicates with a controller via a serial COM port to send control parameters and receive temperature and output data. I modified the original version from four channels to support nine TEC channels and ten temperature sensors. I also expanded the monitoring graphs, added a vertical scrollbar, and updated CSV data logging and calibration for the additional channels. This allows users to monitor temperature changes, compare temperatures across channels, and export data for further analysis in Excel."
+                                data-tags="Wi-Fi, Bluetooth, Data Visualization, UI/UX, Figma"
+                                data-role="UX/UI Designer"
+                                data-year="April, 2026 - June, 2026"
+                                data-status="Group Project"
+                                data-media="image0128/image0128_45.mp4"
+                                data-links="github | GitHub Repo | https://github.com/thitima223/Thermal_Stage_Contro-sample ; scholarships | Scholarships | image0128/image0128_53.pdf">Details</button>
+                                <div class="btn-group-right">
+                                <a href="https://thermalstagecontrol-demo.vercel.app/" target="_blank" class="btn-pill btn-tag">
+                                <span class="feature-item"><img src="https://img.icons8.com/?size=100&id=WmormZxgdCsn&format=png&color=ffffff" alt="demo" class="feature-img"></span> Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Monitor Card 3 -->
+                <div class="design-card">
+                    <div class="design-img-box">
+                        <img src="image0128/image0128_37.png" alt="Monitor Design Preview">
+                    </div>
+                    <div class="design-card-body">
+                        <a href="" target="_blank" class="card-project-title">
+                            CANSAT Dashboards <!-- <span class="arrow-icon">&#8599;</span> -->
+                        </a>
+                        <p class="card-purpose">
+                            <strong></strong> This custom Node-RED dashboard monitors CanSat mission parameters such as temperature, humidity, and light intensity. Data stored in Google Sheets is fetched via HTTPS GET through Google Apps Script for live visualization.
+                        </p>
+                        <div class="card-credits">
+                            <p><strong>Team member:</strong> Jidapa J., Thitima N., Aniwat S.</p>
+                            <p><strong>Advisor:</strong> Assoc.Prof.Dr.Pattareeya D., Asst.Prof.Dr.Lunchakurn T.</p>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="CANSAT Dashboards"
+                                data-category="Thailand CANSAT-ROCKET Competition"
+                                data-heading="CANSAT Dashboards"
+                                data-desc="This custom dashboard is designed to monitor CanSat mission parameters transmitted over LoRa SX1276 telemetry, such as temperature, humidity, and light intensity. Developed using Node-RED, the system retrieves mission records stored in Google Sheets via HTTPS GET requests handled by Google Apps Script. Once the data arrives at Node-RED, it is visualized on a customized monitoring interface in near real time. In addition, this setup provides a reliable way for the ground team to follow environmental conditions and review logged data throughout the mission."
+                                data-tags="Wi-Fi, Bluetooth, Data Visualization, UI/UX, Figma"
+                                data-role="UX/UI Designer"
+                                data-year="2025"
+                                data-status="Group Project"
+                                data-media="image0128/image0128_46.mp4"
+                                data-links="sheet | Data | https://docs.google.com/spreadsheets/d/17asWe87oQYJtOQMqoI5Jex5wDH0w-CRD-iey5w3F6qI/edit?usp=sharing ; appscript | Apps Script | https://github.com/thitima223/CANSAT_data">Details</button>
+                            <div class="btn-group-right">
+                                <a href="https://example.com/ui" target="_blank" class="btn-pill btn-tag">
+                                <span class="feature-item"><img src="https://img.icons8.com/?size=100&id=WmormZxgdCsn&format=png&color=ffffff" alt="demo" class="feature-img"></span> Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="slider-controls">
+                <button class="nav-btn" id="monPrevBtn" aria-label="Previous">&#8249;</button>
+                <div class="dots-container" id="monDots"></div>
+                <button class="nav-btn" id="monNextBtn" aria-label="Next">&#8250;</button>
+            </div>
+        </div>
+
+</div>
+</section>
+
+<!-- Story Section -->
+<section class="story-section" id="story">
+    <div class="story-container">
+
+        <!-- ฝั่งซ้าย: หัวข้อใหญ่ + คำเกริ่น + รายการจุดเด่นมีไอคอน (ไม่มีปุ่ม) -->
+        <div class="story-left">
+            <h2 class="story-headline">
+                Behind the<br>
+                Designs
+            </h2>
+            <p class="story-intro">
+                Every project starts with a little curiosity and watching how people use each app, before slowly coming together as websites, smooth experiences, 3D models, and real working screens. This is the story behind every project I design.
+            </p>
+
+            <div class="story-photos">
+                <div class="story-photo-card">
+                    <img src="image0128/image0128_47.png" alt="Story photo 1">
+                </div>
+                <div class="story-photo-card">
+                    <img src="image0128/image0128_48.png" alt="Story photo 2">
+                </div>
+            </div>
+        </div>
+
+        <!-- ฝั่งขวา: บทบรรยายเล่าเรื่องตัวเอง (ไม่มีรูปภาพ) -->
+        <div class="story-right">
+            <span class="story-label">How did she become her?</span>
+            <p>
+                Before every project becomes a design, it always starts with inspiration or a problem to solve. In the past, I loved joining competitions and inventing new things, but I almost forgot something even more important: being a problem solver.
+            </p>
+            <p>
+                Whenever I build a project, unexpected things always happen. You can notice them in how people actually use it, what they have experienced before, and how well they understand the project. That is why I became interested in gathering user feedback and experiences to keep improving my own work. 
+                I focus on turning hard things into something simple, easy to understand at a glance, and ready to use right away by removing complicated steps. Most importantly, I care about giving users a good impression, because that is what truly makes them remember a product for a long time. This is why design means so much to me: to solve real problems and create a great experience for everyone.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Card Popup -->
+<div class="win-modal-overlay" id="workflowModal" aria-hidden="true">
+    <div class="win-modal-window" id="winModalWindow">
+        
+        <!--Windowspop -->
+        <div class="win-titlebar">
+            <span class="win-title" id="winModalTitle">K-mag Tracer</span>
+            <div class="win-controls">
+                <button type="button" class="win-ctrl-btn" id="winMinBtn" aria-label="Minimize">&#8722;</button>
+                <button type="button" class="win-ctrl-btn" id="winMaxBtn" aria-label="Maximize">&#10064;</button>
+                <button type="button" class="win-ctrl-btn win-close-btn" id="winCloseBtn" aria-label="Close">&#10005;</button>
+            </div>
+        </div>
+
+        <div class="win-body">
+            <div class="win-media-pane">
+                <div class="win-media-badge" id="winModalBadge">
+                    <span class="win-rec-dot"></span> WORKFLOW PREVIEW
+                </div>
+                <img id="winModalImg" src="" alt="Project Workflow Preview">
+                <video id="winModalVideo" autoplay muted loop playsinline style="display: none;"></video>
+            </div>
+
+            <div class="win-info-pane">
+                <div class="win-info-top">
+                    <span class="win-eyebrow" id="winModalCategory">PRODUCT DESIGN / CASE STUDY</span>
+                    <h2 class="win-heading" id="winModalHeading">K-Mag Tracer.</h2>
+                    <p class="win-desc" id="winModalDesc"></p>
+
+                    <div class="win-tags" id="winModalTags"></div>
+
+                    <div class="win-meta-grid">
+                        <div class="win-meta-item">
+                            <span class="win-meta-label">ROLE</span>
+                            <span class="win-meta-val" id="winModalRole">UX/UI Designer</span>
+                        </div>
+                        <div class="win-meta-item">
+                            <span class="win-meta-label">YEAR</span>
+                            <span class="win-meta-val" id="winModalYear">2025-2026</span>
+                        </div>
+                        <div class="win-meta-item">
+                            <span class="win-meta-label">STATUS</span>
+                            <span class="win-meta-val" id="winModalStatus">Completed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="win-links-section" id="winLinksSection">
+                    <span class="win-links-label"><!--&#10022;--> View More<!-- · กดเพื่อดูรายละเอียดเพิ่มเติม--></span>
+                    <div class="win-links-group" id="winLinksContainer"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- File -->
+<section class="tab-folder-section" id="experience">
+    <div class="container">
+        <div class="folder-wrapper">
+            
+            <!-- ปุ่มแท็บด้านบน 3 ปุ่ม -->
+            <div class="folder-tabs">
+                <button class="tab-btn active" onclick="switchTab(event, 'tab-trainee')">Trainee</button>
+                <button class="tab-btn" onclick="switchTab(event, 'tab-about')">Poster</button>
+                <!-- <button class="tab-btn" onclick="switchTab(event, 'tab-calendar')">Calendar</button> -->
+            </div>
+
+            <!-- กล่องเนื้อหาหลักขอบขาวมน -->
+            <div class="folder-content-box">
+                
+                <!-- TAB 1: TRAINEE (เลื่อนขึ้น-ลงได้) -->
+                <div id="tab-trainee" class="tab-pane active trainee-scroll-pane">
+                    <div class="trainee-images-list">
+                        <img src="image0128/image0128_14.png" alt="Trainee 14">
+                        <img src="image0128/image0128_15.png" alt="Trainee 15">
+                        <img src="image0128/image0128_16.png" alt="Trainee 16">
+                        <img src="image0128/image0128_17.png" alt="Trainee 17">
+                        <img src="image0128/image0128_18.png" alt="Trainee 18">
+                        <img src="image0128/image0128_19.png" alt="Trainee 19">
+                        <img src="image0128/image0128_20.png" alt="Trainee 20">
+                        <img src="image0128/image0128_21.png" alt="Trainee 21">
+                        <img src="image0128/image0128_22.png" alt="Trainee 22">
+                    </div>
+                </div>
+
+                <!-- TAB 2: ABOUT ME (ไม่มี Scroll) -->
+                <div id="tab-about" class="tab-pane">
+                    <!-- <h2 class="about-heading">Poster</h2>
+                    <p class="about-sub">Click any poster to view full size.</p> -->
+
+                    <div class="poster-grid">
+                        <button type="button" class="poster-card" data-poster="image0128/image0128_54.png" aria-label="View full poster 1">
+                            <img src="image0128/image0128_54.png" alt="dust">
+                            <span class="poster-zoom-hint" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="7"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                            <line x1="11" y1="8" x2="11" y2="14"/>
+                            <line x1="8" y1="11" x2="14" y2="11"/>
+                            </svg>Zoom
+                            </span>
+                        </button>
+
+                        <button type="button" class="poster-card" data-poster="image0128/image0128_55.png" aria-label="View full poster 2">
+                            <img src="image0128/image0128_55.png" alt="game">
+                            <span class="poster-zoom-hint" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="7"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                            <line x1="11" y1="8" x2="11" y2="14"/>
+                            <line x1="8" y1="11" x2="14" y2="11"/>
+                            </svg>Zoom
+                            </span>
+                        </button>
+
+                        <button type="button" class="poster-card" data-poster="image0128/image0128_57.png" aria-label="View full poster 2">
+                            <img src="image0128/image0128_57.png" alt="game">
+                            <span class="poster-zoom-hint" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="7"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                            <line x1="11" y1="8" x2="11" y2="14"/>
+                            <line x1="8" y1="11" x2="14" y2="11"/>
+                            </svg>Zoom
+                            </span>
+                        </button>
+
+                        <button type="button" class="poster-card" data-poster="image0128/image0128_63.png" aria-label="View full poster 2">
+                            <img src="image0128/image0128_63.png" alt="game">
+                            <span class="poster-zoom-hint" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="7"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                            <line x1="11" y1="8" x2="11" y2="14"/>
+                            <line x1="8" y1="11" x2="14" y2="11"/>
+                            </svg>Zoom
+                            </span>
+                        </button>
+                </div>
+            </div>
+    </div>
+</div>
+
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Project Card -->
+<section id="properties">
+    <div class="container">
+        
+        <div class="section-header">
+            <h2 class="section-title">Project</h2>
+        </div>
+
+        <!-- Hardware Section -->
+        <div class="slider-wrapper">
+            <div class="properties-grid design-grid" id="hardwareTrack">
+                
+                <!-- Hardware Card 1 -->
+                <div class="design-card">
+                    <div class="design-img-box project-img-box">
+                        <img src="image0128/image0128_5.jpg" alt="CANSAT and Eject System">
+                        <span class="hardware-tag">Hardware</span>
+                    </div>
+                    <div class="design-card-body">
+                        <h3 class="card-project-title">CANSAT and Eject System</h3>
+                        <p class="card-purpose"> This 3D design features a CanSat, rocket, and ejection system for data acquisition missions. Built to house custom electronic circuits, the lightweight structure avoids interfering with LoRa signals for reliable long range airborne telemetry.
+                        </p>
+                        <div class="project-meta-row">
+                            <span class="project-tool-badge">
+                                <img src="https://img.icons8.com/color/48/solidworks.png" alt="solidworks">SOLIDWORKS
+                            </span>
+                            <span class="project-stat-pill">20+ path</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="CANSAT and Eject System"
+                                data-category="HARDWARE PROJECT"
+                                data-heading="CANSAT and Eject System"
+                                data-desc="This 3D mechanical design covers the CanSat, rocket structure, and ejection system developed for airborne data acquisition missions. Modeled in SOLIDWORKS, the structure is engineered to securely house custom electronic circuits while keeping the overall weight low for flight performance. Careful attention was given to material selection and structural layout to avoid interfering with LoRa SX1276 signals. As a result, the system maintains reliable long range data transmission throughout the mission, supporting near real time monitoring on the ground dashboard."
+                                data-tags="SOLIDWORKS, 20+ path, Hardware, LoRa"
+                                data-role="Hardware Designer"
+                                data-year="2025-2026"
+                                data-status="Completed"
+                                data-media="image0128/image0128_5.jpg"
+                                data-links="paper | Document | image0128/image0128_58.pdf; sheet | Data | https://docs.google.com/spreadsheets/d/17asWe87oQYJtOQMqoI5Jex5wDH0w-CRD-iey5w3F6qI/edit?usp=sharing ; appscript | Apps Script | https://github.com/thitima223/CANSAT_data ">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hardware Card 2 -->
+                <div class="design-card">
+                    <div class="design-img-box project-img-box">
+                        <img src="image0128/image0128_36.png" alt="Design Pulse-Width Discriminator for Positive-Going Pulse">
+                        <span class="hardware-tag">Hardware</span>
+                    </div>
+                    <div class="design-card-body">
+                        <h3 class="card-project-title">Design Pulse-Width Discriminator for Positive-Going Pulse</h3>
+                        <p class="card-purpose"> Clean signals from noisy inputs. This pulse width discriminator uses op amps and logic control to filter noise, verify pulse width, and generate a standard output, complete with Falstad simulation and EasyEDA PCB designs.
+                        </p>
+                        <div class="project-meta-row">
+                            <span class="project-tool-badge">
+                                <img src="https://cdn-1.webcatalog.io/catalog/easyeda/easyeda-icon-filled-256.png?v=1714774228381" alt="easyeda">EasyEDA
+                            </span>
+                            <span class="project-stat-pill">47 Component</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="Pulse-Width Discriminator"
+                                data-category="HARDWARE PROJECT"
+                                data-heading="Design Pulse-Width Discriminator for Positive-Going Pulse"
+                                data-desc="This pulse width discriminator circuit receives noisy positive signals, filters out unwanted noise, and checks pulse duration before producing a clean output. Using LM741 op amps and a 7402 NOR gate, it converts pulse width into a charging voltage so narrow pulses are rejected while valid 10 ms pulses trigger a 2 ms output after a 2 ms delay. I also verified the circuit in Falstad with a 200 Hz sine wave to confirm narrow pulses do not trigger the output, and designed two layer THT and SMT PCBs in EasyEDA"
+                                data-tags="EasyEDA, 47 Component, Hardware"
+                                data-role="Hardware Designer"
+                                data-year="2025-2026"
+                                data-status="Completed"
+                                data-media="image0128/image0128_36.png"
+                                data-links="github | GitHub Repo | https://github.com/thitima223/Design-Pulse-Width-Discriminator-for-Positive-Going-Pulse; circuit | Circuit Diagram | https://www.falstad.com/circuit/circuitjs.html?ctz=CQAgzCAMB0l3AWAnC1b0DZwA4BM0B2DXAVjwEYEwVIMEQUQSQqmBTAWnPICgFIkIcrmxCiIUlnLjyUaFg7VoSBCQJgCtMJWQQYkXNvjGTBqDwBOQ3JCEZbCUeXtQh3EpB4B3a7ed+RBixPH2FRJCkXCPMrXH4gu1topPV+b3AbBIRnBM8rbKlxMDBC4IkqMDzwEvLbYtLXcngeMHpyADkCElwAQSEhTkE-eQFsEm4kEiRsSGLKEAxoUX1cHgAvFhy4uprtiSFO7p7LJgR6aILc32N0y4uc6WCWtvbVDCkBjiGJaA0zkQwJBK-1wGAIC2g9H0cBI602WFwcXhQiQuH2HTeGB4ACVrKI4qIZuVlq54vhiK5bDBYa0QAAzLwAEwsAHsAA4AHQAjjBwbJcINGoQSKpWs5AXBWny4HJILxGSwCGi9gglWIEfSmazOTzCLcHuJVWjHuYfJcVWq9iFTucsCK2uIqsRbTark1mvxBHQ-MIQEQnL7ZDAFEpJrRUOQ8EhINgVLLDO7TCY0U6ySQsN6hNgoUJKh50pmwgt4pGoSdsGBjb6CNm3CmJEq4OW6Fn6IXa7ZDErNOlsC3uGi+20O73+76hxlTSAJ5WQBxHJPPABjV0m+21FhMaCIwXkaCRgzYbD+yQFZjQoPpdcW5Xxa3X+Lr7Qpngrh+2eyd+Jt7ceJPGchOFEMBIRIdMh2oBBQXBC8p0-Dd4OfcwAHNXSQp8aipcsZSQxDfQcG4rDwtFENRRobk9YtRH4UQlWomN+mDOdsCWOBYz7WhETzFNYATf9kzgnCyLoYCyNWKwZlsDx6HAphIBzchoybHxZKgmSMFEaSYgWWc1KYDSWCRPxCOnGUaL9boWAYuo92wXszIYyS5LLHwnKQpzzM8DYJ2dad+1rY1XnTLFUJ8pEfIXLDXJlXzZN8qpZK0uKjIkG5vJi8KZVkwLMXsj9wpbeK4ScrSSoMnLgp4BV1xNI11XRV5KDs2kGWZdluV5RR+gFL4hS6UUCglWZVSEGV9HlBYcN9J9fTRVrtQ6whFGeTU2p1TrjQkQVhn6oFBr-KVRqpWAJtUpFkCwPS5q1drdQIDhxJYC5zuieLUpuFSDN8i6FiM25XqRepfrLDYgd8oGqGVA4ul6HhyCBcAzkM+hIeR7rXFhFczmol7LvOz5ll+d4MFabJKkjDSNFlOUpyBvYIZya1SeRBmnh8ZnUYh2drT2aJKySNmJHTeqgZNLyGzRTmalRir3hOXA1RlhjUc7MhlIllhZwVtEgUF7XNeVS0j20-WRCcALjY-SSqn13W7CYTDEY9ARTIN1s3aDeQ5xgXRj2jbZJi6QmDCMfj4BfFdSwkY2o5KBxwHkIggO9yEkEjMYzmjRS8FwT24EvVDY5cWOOynIuAjqFxPAVYRK4r6P8QObJHHSKOzd8Buy8ydutktk5e6cS7GaO9WiUuHJLmtMeFwnyL+8ume7UdxMqhyO2cje1pmnZmpfI3v6V3nYC0SPh3LoTpBBUWYokDAMhyEqMEEAweHqcvKxT7t0-N-4be5wXPeGY-quVnAOPybR8I4mLKrDMxtJCUisgnIMlJoCwh8DDKytEkaeVbrWJW1FubpDopgv02DrJ5RIRWSW5CzS6XOguPSngWo3XWktNoW1eo7RFHtcUB0RrullBNNeNRP67FWgtO684oGKWNEjPYOgEFkipCg2EuJND0CJBgokyilEIOpFAjSwFxDqCwBoMoBFUp6NQdIwIv96p2J0Z2ZRx1VF4hYP2Q0LZHFzkyM46xuJDEsHiCYoJzjEEPTCfotR8khBIwwQo7xESrGuJkalfESiSQWKSX4tBOlJZIm+kiVYZoDRDykGJfUCJzpbDvK3QIqSiwEnMLiRethB7KP5FlZJdS-DF3qVXdIXBAjdFEFwaagRrT+jrH6WsYDrS+VevEZIBZzoFIYX9FkTBBDD09Ns46xgkBEHTKQVwOtBBgB4Js4uZRdk-HPLAeAhzATEGYPySa4BLkMFkDsgQgh7nwBrMIZgUM04fKAA; paper | Document | image0128/image0128_59.pdf ">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hardware Card 3 -->
+                <div class="design-card">
+                    <div class="design-img-box project-img-box">
+                        <img src="image0128/image0128_4.jpg" alt="Magnetic Field Sensor Case">
+                        <span class="hardware-tag">Hardware</span>
+                    </div>
+                    <div class="design-card-body">
+                        <h3 class="card-project-title">Magnetic Field Sensor Case</h3>
+                        <p class="card-purpose">
+                            Modeled in SOLIDWORKS and produced through 3D printing, this custom enclosure houses a magnetic field sensor and its electronic components. It balances compact protection, accurate component alignment, and convenient handling for laboratory experiments.
+                        </p>
+                        <div class="project-meta-row">
+                            <span class="project-tool-badge">
+                                <img src="https://img.icons8.com/color/48/solidworks.png" alt="solidworks">SOLIDWORKS
+                            </span>
+                            <span class="project-stat-pill">4 path</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="Magnetic Field Sensor Case"
+                                data-category="HARDWARE PROJECT"
+                                data-heading="Magnetic Field Sensor Case"
+                                data-desc="This project focuses on designing a custom 3D enclosure for a magnetic field sensor device used in laboratories and education. Modeled in SOLIDWORKS, the case is structured to securely house the sensor module and internal electronics while keeping the overall form compact and easy to handle. Accurate spacing and layout help protect the hardware during repeated classroom and lab use. Once the CAD model was finalized, the enclosure was fabricated through 3D printing to produce a functional physical housing ready for assembly and real world testing."
+                                data-tags="SOLIDWORKS, 4 path, Hardware, Custom PCB"
+                                data-role="Hardware Designer"
+                                data-year="2025-2026"
+                                data-status="Completed"
+                                data-media="image0128/image0128_4.jpg"
+                                data-links="github | GitHub Repo | https://github.com/thitima223/MagneticsensorCase ">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hardware Card 4 -->
+                <div class="design-card">
+                    <div class="design-img-box project-img-box">
+                        <img src="image0128/image0128_9.jpg" alt="Development of a Prototype Game Console Controlled by Pedal Interfaces">
+                        <span class="hardware-tag">Hardware</span>
+                    </div>
+                    <div class="design-card-body">
+                        <h3 class="card-project-title">Development of a Prototype Game Console Controlled by Pedal Interfaces</h3>
+                        <p class="card-purpose"> Built on a Raspberry Pi 4 using Python, this prototype console connects dual sustain pedals, a rotary encoder, and a push switch designed in EasyEDA. I also crafted the game animations and characters.
+                        </p>
+                        <div class="project-meta-row">
+                            <span class="project-tool-badge">
+                                <img src="https://cdn-1.webcatalog.io/catalog/easyeda/easyeda-icon-filled-256.png?v=1714774228381" alt="easyeda">EasyEDA
+                            </span>
+                            <span class="project-stat-pill">6 Component</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="Prototype Game Console"
+                                data-category="HARDWARE PROJECT"
+                                data-heading="Development of a Prototype Game Console Controlled by Pedal Interfaces"
+                                data-desc="This prototype game console is built around a Raspberry Pi 4 microcomputer, which processes inputs like a compact computer and supports programming in Python. Designed in EasyEDA, the hardware schematic connects two sustain pedals, a rotary encoder with an integrated push button, and a tactile switch to the GPIO pins for physical game control. Alongside developing the hardware interface, I also designed the game animations and characters, bringing custom electronics and creative visuals together in one playable prototype."
+                                data-tags="EasyEDA, 6 Component, Hardware"
+                                data-role="Hardware Designer"
+                                data-year="2025-2026"
+                                data-status="Completed"
+                                data-media="image0128/image0128_9.jpg"
+                                data-links="circuit | Circuit Diagram | image0128/image0128_9.jpg; poster | Poster | image0128/image0128_55.png">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hardware Card 5 -->
+                <div class="design-card">
+                    <div class="design-img-box project-img-box">
+                        <img src="image0128/image0128_6.jpg" alt="TTGO LoRa32 SX1276 Case">
+                        <span class="hardware-tag">Hardware</span>
+                    </div>
+                    <div class="design-card-body">
+                        <h3 class="card-project-title">TTGO LoRa32 SX1276 Case</h3>
+                        <p class="card-purpose"> Compact protection for long range wireless modules. Modeled in SOLIDWORKS and 3D printed, this custom enclosure fits the TTGO LoRa32 SX1276 board with dedicated openings for the antenna, screen, and charging port.
+                        </p>
+                        <div class="project-meta-row">
+                            <span class="project-tool-badge">
+                                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Fusion360_Logo.svg/1280px-Fusion360_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="fusion 360">Fusion 360
+                            </span>
+                            <span class="project-stat-pill">3 path</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="TTGO LoRa32 SX1276 Case"
+                                data-category="HARDWARE PROJECT"
+                                data-heading="TTGO LoRa32 SX1276 Case"
+                                data-desc="This project focuses on designing a custom 3D enclosure for the TTGO LoRa32 SX1276 wireless transceiver module. Modeled in SOLIDWORKS, the case is tailored to hold the board securely while protecting it during field deployments and hardware testing. Special attention was given to precise cutouts for the OLED display, external antenna connector, buttons, and USB port for convenient operation. Once finalized, the model was fabricated via 3D printing to create a lightweight and durable housing ready for real world IoT applications."
+                                data-tags="Fusion 360, 3 path, Hardware"
+                                data-role="Hardware Designer"
+                                data-year="2025-2026"
+                                data-status="Completed"
+                                data-media="image0128/image0128_6.jpg"
+                                data-links="paper | 3D CAD | image0128/image0128_6.jpg ">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hardware Card 6 -->
+                 <div class="design-card">
+                    <div class="design-img-box project-img-box">
+                        <img src="image0128/image0128_35.png" alt="Introduction to TTGO LoRa32 SX1276 Case">
+                        <span class="hardware-tag">Hardware</span>
+                    </div>
+                    <div class="design-card-body">
+                        <h3 class="card-project-title">BUS TRACK</h3>
+                        <p class="card-purpose"> BUS TRACK provides live tracking for Faculty of Engineering shuttle buses so students know arrival times at each building. Built in EasyEDA around an LTE and GPS board, it features regulated power and LED indicators.
+                        </p>
+                        <div class="project-meta-row">
+                            <span class="project-tool-badge">
+                                <img src="https://cdn-1.webcatalog.io/catalog/easyeda/easyeda-icon-filled-256.png?v=1714774228381" alt="easyeda">EasyEDA
+                            </span>
+                            <span class="project-stat-pill">8 Component</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="BUS TRACK"
+                                data-category="HARDWARE PROJECT"
+                                data-heading="BUS TRACK"
+                                data-desc="BUS TRACK is designed to monitor the live location of shuttle buses inside the Faculty of Engineering so students know when the next bus will arrive at their building. Designed in EasyEDA, this hardware schematic centers on a cellular LTE and GPS board paired with a dedicated header for external GPS signals. The circuit also integrates an XL4005 power regulation module and dual transistor driven LED indicators, providing a compact and reliable onboard tracking unit for daily campus use."
+                                data-tags="EasyEDA, 8 Component, Hardware"
+                                data-role="Hardware Designer"
+                                data-year="2025-2026"
+                                data-status="Completed"
+                                data-media="image0128/image0128_35.png"
+                                data-links="circuit | Circuit Diagram | image0128/image0128_35.png ">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+
+            </div>
+
+            <div class="slider-controls">
+                <button class="nav-btn" id="hwPrevBtn" aria-label="Previous">&#8249;</button>
+                <div class="dots-container" id="hwDots"></div>
+                <button class="nav-btn" id="hwNextBtn" aria-label="Next">&#8250;</button>
+            </div>
+        </div>
+
+        <!-- Software Section -->
+        <br><div class="slider-wrapper">
+            <div class="properties-grid design-grid" id="softwareTrack">
+
+                <!-- Software Card 1 -->
+                <div class="design-card">
+                    <div class="design-img-box project-img-box">
+                        <img src="image0128/image0128_33.png" alt="Electronic Kit Management System">
+                        <span class="software-tag">Software</span>
+                    </div>
+                    <div class="design-card-body">
+                        <h3 class="card-project-title">Electronic Kit Management System</h3>
+                        <p class="card-purpose"> This relational database manages electronic lab kits across six laboratory courses using XAMPP, phpMyAdmin (SQL). Built with ER diagrams and normalization, it tracks stock levels, kit packing, and semester borrowing to prevent missing parts.
+                        </p>
+                        <div class="project-meta-row">
+                            <span class="project-tool-badge">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="sql">SQL
+                            </span>
+                            <span class="project-stat-pill">SQL</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="Electronic Kit Management System"
+                                data-category="SOFTWARE PROJECT"
+                                data-heading="Electronic Kit Management System"
+                                data-desc="The Electronic Kit Management System is a relational database designed to organize electronic lab kits across six laboratory courses. It solves common lab issues such as lost parts, packing mistakes, and unclear central stock. Starting from ER diagrams, relational schemas, and normalization to reduce data redundancy, the structure covers eight core tables built with XAMPP, phpMyAdmin, and Standard SQL. Practical SQL queries then verify required lab parts, box availability, maintenance status, and maximum kits buildable from stock while tracking semester borrowing and returns."
+                                data-tags="SQL, Database, Software"
+                                data-role="Developer"
+                                data-year="2025-2026"
+                                data-status="Completed"
+                                data-media="image0128/image0128_33.png"
+                                data-links="github | GitHub Repo | https://github.com/thitima223/EMS_Database ; miro | Diagram | https://miro.com/app/board/uXjVEDMHJyk=/?share_link_id=578562595898 ; presentation | Presentation | image0128/image0128_62.pdf ">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Software Card 2 -->
+                <div class="design-card">
+                    <div class="design-img-box project-img-box">
+                        <img src="image0128/image0128_31.png" alt="Mango color separation">
+                        <span class="software-tag">Software</span>
+                    </div>
+                    <div class="design-card-body">
+                        <h3 class="card-project-title">Mango color separation</h3>
+                        <p class="card-purpose"> Built with Python, OpenCV, and an ESP32 CAM, this vision system classifies mangoes into three ripeness stages using HSV color ranges, estimating days to ripen so shipments leave the farm on time.
+                        </p>
+                        <div class="project-meta-row">
+                            <span class="project-tool-badge">
+                                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Arduino_IDE_logo.svg/3840px-Arduino_IDE_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="easyeda">Arduino IDE
+                            </span>
+                            <span class="project-stat-pill">C/C++</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="Mango color separation"
+                                data-category="SOFTWARE PROJECT"
+                                data-heading="Mango color separation"
+                                data-desc="This computer vision system uses Python, OpenCV, and an ESP32 CAM module to classify mango ripeness by color. It fetches live frames over WiFi, converts them to HSV color space, and separates three stages: ripe, wait two days, and wait four days. Using contour detection to filter out small background noise, the script outlines the main fruit, displays its Thai status label on screen, and shows segmented mask views. In the future, these ripeness estimates can guide dispatch and shipping timing so mangoes arrive at stores perfectly ripe."
+                                data-tags="EasyEDA, C/C++, Software"
+                                data-role="Developer"
+                                data-year="2025-2026"
+                                data-status="Completed"
+                                data-media="image0128/image0128_31.png"
+                                data-links="github | GitHub Repo | https://github.com/thitima223/mango-color-separation; presentation | Presentation | image0128/image0128_56.pdf">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Software Card 3 -->
+                 <div class="design-card">
+                    <div class="design-img-box project-img-box">
+                        <img src="image0128/image0128_7.jpg" alt="Interference patterns">
+                        <span class="software-tag">Software</span>
+                    </div>
+                    <div class="design-card-body">
+                        <h3 class="card-project-title">Interference patterns</h3>
+                        <p class="card-purpose"> Turn raw laser interference images into clear analytical data. Built with Python, OpenCV, and Matplotlib, to visualize interference fringes from a red Helium Neon laser interferometer. Plotting the central grayscale intensity profile helps inspect patterns for high precision optical research.
+                        </p>
+                        <div class="project-meta-row">
+                            <span class="project-tool-badge">
+                                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Google_Colaboratory_SVG_Logo.svg/960px-Google_Colaboratory_SVG_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="colab">Colab/Kaggle
+                            </span>
+                            <span class="project-stat-pill">Python</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="Interference patterns"
+                                data-category="SOFTWARE PROJECT"
+                                data-heading="Interference patterns"
+                                data-desc="This Python script is designed to analyze optical interference fringe patterns captured from an interferometer using a red Helium Neon laser. Built in Google Colab with OpenCV and Matplotlib, it loads the captured image in grayscale to examine brightness levels from 0 to 255. Next, the script slices a horizontal line across the center of the frame and plots a 1D intensity profile against pixel position. Because Helium Neon lasers offer high coherence and stable wavelengths, this visualization supports detailed fringe inspection for high precision optical research."
+                                data-tags="Colab/Kaggle, Python, Image Processing"
+                                data-role="Developer"
+                                data-year="2025-2026"
+                                data-status="Completed"
+                                data-media="image0128/image0128_7.jpg"
+                                data-links="github | GitHub Repo | https://github.com/thitima223/Interference-patterns ">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Software Card 4 -->
+                <div class="design-card">
+                    <div class="design-img-box project-img-box">
+                        <img src="image0128/image0128_61.png" alt="Dashboards Monitoring using Node-RED">
+                        <span class="software-tag">Software</span>
+                    </div>
+                    <div class="design-card-body">
+                        <h3 class="card-project-title">Support Vector Machine for predicting solar panel dust cleaning.</h3>
+                        <p class="card-purpose"> This SPC2025 project monitors solar panel dust using an ESP32, GP2Y1010AU0F, and INA219. Interactive Python and Plotly visuals demonstrate an RBF kernel separating plane to explain Support Vector Machine predictions for panel cleaning.
+                        </p>
+                        <div class="project-meta-row">
+                            <span class="project-tool-badge">
+                                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Google_Colaboratory_SVG_Logo.svg/960px-Google_Colaboratory_SVG_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="colab">Colab/Kaggle
+                            </span>
+                            <span class="project-stat-pill">Python</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-pill btn-white workflow-trigger"
+                                data-win-title="Support Vector Machine for predicting solar panel dust cleaning."
+                                data-category="SOFTWARE PROJECT"
+                                data-heading="Support Vector Machine for predicting solar panel dust cleaning."
+                                data-desc="Presented at SPC2025, this research develops a live dust monitoring system to improve solar panel efficiency by combining IoT hardware with machine learning concepts. An ESP32 collects dust density from a GP2Y1010AU0F sensor and voltage and current readings from an INA219 sensor, transmitting values over WiFi for remote viewing on phones or desktops. To explain how Support Vector Machine models classify panel conditions, I created interactive 2D and 3D Plotly visualizations in Google Colab using an RBF kernel transformation and separating plane across voltage, dust, and current axes."
+                                data-tags="Support Vector Machine, Python, Plotly, Software"
+                                data-role="Developer"
+                                data-year="2025-2026"
+                                data-status="Completed"
+                                data-media="image0128/image0128_61.png"
+                                data-links="github | GitHub Repo | https://github.com/thitima223/SVM_SPC2025; paper | Poster | image0128/image0128_60.png">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="slider-controls">
+                <button class="nav-btn" id="swPrevBtn" aria-label="Previous">&#8249;</button>
+                <div class="dots-container" id="swDots"></div>
+                <button class="nav-btn" id="swNextBtn" aria-label="Next">&#8250;</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Poster Lightbox Popup -->
+<div class="poster-lightbox" id="posterLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Poster preview">
+    <button type="button" class="poster-lightbox-close" id="posterLightboxClose" aria-label="Close preview">&#10005;</button>
+    <div class="poster-lightbox-content">
+        <img id="posterLightboxImg" src="" alt="">
+    </div>
+</div>
+
+<!-- Gallery Marquee Section -->
+<section class="gallery-section" id="gallery">
+    <div class="gallery-header">
+        <h2 class="gallery-headline">
+            Work Gallery
+        </h2>
+        <p class="gallery-sub">
+            I hope my little collection made you smile. Until we meet again♡
+        </p>
+    </div>
+
+    <div class="marquee-wrapper">
+        <!-- แถวที่ 1: เลื่อนซ้ายไปขวา (10 รูป) -->
+        <div class="marquee-row marquee-right">
+            <div class="marquee-track">
+                <div class="marquee-group">
+                    <div class="marquee-card"><img src="image0128/image0128_64.jpg" alt="Gallery 1-1"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_65.jpg" alt="Gallery 1-2"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_66.jpg" alt="Gallery 1-3"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_67.jpg" alt="Gallery 1-4"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_68.jpg" alt="Gallery 1-5"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_69.jpg" alt="Gallery 1-6"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_70.jpg" alt="Gallery 1-7"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_71.jpg" alt="Gallery 1-8"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_72.jpg" alt="Gallery 1-9"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_73.jpg" alt="Gallery 1-10"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- แถวที่ 2: เลื่อนขวาไปซ้าย (10 รูป) -->
+        <div class="marquee-row marquee-left">
+            <div class="marquee-track">
+                <div class="marquee-group">
+                    <div class="marquee-card"><img src="image0128/image0128_74.jpg" alt="Gallery 2-1"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_75.jpg" alt="Gallery 2-2"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_76.jpg" alt="Gallery 2-3"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_77.jpg" alt="Gallery 2-4"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_78.jpg" alt="Gallery 2-5"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_79.jpg" alt="Gallery 2-6"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_80.jpg" alt="Gallery 2-7"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_81.jpg" alt="Gallery 2-8"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_82.jpg" alt="Gallery 2-9"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_83.jpg" alt="Gallery 2-10"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- แถวที่ 3: เลื่อนซ้ายไปขวา (10 รูป) -->
+        <div class="marquee-row marquee-right marquee-fast">
+            <div class="marquee-track">
+                <div class="marquee-group">
+                    <div class="marquee-card"><img src="image0128/image0128_84.jpg" alt="Gallery 3-1"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_85.jpg" alt="Gallery 3-2"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_86.jpg" alt="Gallery 3-3"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_87.jpg" alt="Gallery 3-4"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_88.jpg" alt="Gallery 3-5"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_89.jpg" alt="Gallery 3-6"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_90.jpg" alt="Gallery 3-7"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_91.jpg" alt="Gallery 3-8"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_92.jpg" alt="Gallery 3-9"></div>
+                    <div class="marquee-card"><img src="image0128/image0128_93.jpg" alt="Gallery 3-10"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer page -->
+<footer id="footer">
+        <div class="footer-grid">
+            
+            <div class="footer-brand">
+                <h2>THITIMA NAEOPAYA</h2>
+                
+                <p>King Mongkut's Institute of Technology Ladkrabang</p>
+                <p>Bachelor of Science  and  Bachelor of Engineering</p>
+                <p>Major Industrial Physics and Engineering in IoT System and Information Engineering (Dual Degree)</p>
+                <p>Currently in Year 2 (2024–Present)</p>
+            </div>
+
+            <div class="footer-col">
+                <h4></h4>
+                <ul>
+                    <li><a href="#"></a></li>
+                    <li><a href="#"></a></li>
+                    <li><a href="#"></a></li>
+                    <li><a href="#"></a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4></h4>
+                <ul>
+                    <li><a href="#"></a></li>
+                    <li><a href="#"></a></li>
+                    <li><a href="#"></a></li>
+                    <li><a href="#"></a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="footer-contact"><a href="mailto:thitimanaeopaya@gmail.com" class="icon-link"><span><img src="https://img.icons8.com/?size=100&id=nQ4dZIRCI0nW&format=png&color=000000" alt="email" class="footer-custom-icon" /></span></a></div>
+                <div class="footer-contact"><a href="https://www.linkedin.com/in/thitima-naeopaya-49260b32a/" class="icon-link"><span><img src="https://img.icons8.com/?size=100&id=67570&format=png&color=000000" alt="linkedin" class="footer-custom-icon"></span></a></div>
+                <div class="footer-contact"><a href="tel:0982821019" class="icon-link"><span><img src="https://img.icons8.com/?size=100&id=8U0YyPNowmTt&format=png&color=000000" alt="tel" class="footer-custom-icon"></span></a></div>
+                <div class="footer-contact"><a href="https://github.com/thitima223" class="icon-link"><span><img src="https://img.icons8.com/?size=100&id=sbhfmWq4KRr1&format=png&color=000000" alt="github" class="footer-custom-icon" /></span></a></div>
+                <div class="footer-contact"><a href="https://www.facebook.com/thitima.nawpraya?mibextid=wwXIfr&rdid=75HBKzqhw7UUGlUJ&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F15ej1vL6bS%2F%3Fmibextid%3DwwXIfr#" class="icon-link"><span><img src="https://img.icons8.com/?size=100&id=67554&format=png&color=000000" alt="facebook" class="footer-custom-icon" /></span></a></div>
+                <div class="footer-contact"><a href="https://www.instagram.com/thitimamyblue/" class="icon-link"><span><img src="https://img.icons8.com/?size=100&id=YtpeVQhQ8USm&format=png&color=000000" alt="ig" class="footer-custom-icon"></span></a></div>
+            </div>
+
+        </div>
+        <div class="footer-grid"> 
+            </div> 
+        <p class="copyright">&copy; 2026 Prtfolio. Developed by Thitima.</p>
+</footer>
+
+
+<script src="67050128.js"></script>
+</body>
+
+</html>
