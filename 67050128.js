@@ -452,9 +452,9 @@ document.addEventListener("DOMContentLoaded", setupMarqueeGallery);
     }
 
     // set default theme to Midnight (dark) if never selected
-    let savedTheme = 'dark';
+    let savedTheme = 'light';
     try {
-        savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
+        savedTheme = localStorage.getItem('portfolio-theme') || 'light';
     } catch (_) {}
     applyTheme(savedTheme === 'dark');
 
