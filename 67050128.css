@@ -561,16 +561,19 @@ html {
     font-size: 1.4rem;
     font-weight: 700;
     text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
+    display: block; /*cut inline-flex*/
+    align-self: flex-start; /*separate line follow card .design-card-body it be flex column */
     margin-bottom: 12px;
     transition: all 0.2s ease;
 }
 
 .card-project-title .arrow-icon {
     font-size: 1.25rem;
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    line-height: 1;/*separate line with arrow it further away from the other lines*/
+    vertical-align: -0.1em; /*center*/
+    margin-left: 4px;
     transition: transform 0.2s ease;
 }
 
